@@ -18,7 +18,7 @@ Every chapter follows the same shape:
 |---|---------|---------------|
 | 00 | [The big picture: predicting goals with probabilities](00-big-picture.md) | — |
 | 01 | [Project foundation: structure, tools and Git](01-project-foundation.md) | Phase 0 |
-| 02 | Getting the data *(coming in phase 1)* | Phase 1 |
+| 02 | [Getting the data: a reproducible data pipeline](02-data-pipeline.md) | Phase 1 |
 | 03 | The Poisson model *(coming in phase 2)* | Phase 2 |
 
 See also the [glossary](glossary.md).

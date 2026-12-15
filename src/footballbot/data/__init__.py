@@ -1,4 +1,5 @@
-"""Data layer: downloading, cleaning and storing match data and odds.
+"""Data layer: downloading, cleaning, validating and storing match data and odds.
 
-Empty for now. Planned in roadmap phase 1. See docs/architecture.md.
+Entry point: :func:`footballbot.data.pipeline.build_matches`, or the command
+``footballbot data build``. See docs/learning/02-data-pipeline.md.
 """

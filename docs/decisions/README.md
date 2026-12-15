@@ -28,5 +28,6 @@ Statuses: `Proposed` → `Accepted` → (`Superseded` | `Deprecated`).
 | [0007](0007-interface.md) | Interface: CLI first, Streamlit later | Accepted |
 | [0008](0008-python-tooling.md) | Python tooling: uv, src layout, ruff, pytest, GitHub Actions | Accepted |
 | [0009](0009-learning-first-documentation.md) | Learning-first documentation | Accepted |
+| [0010](0010-match-data-pipeline.md) | Match data pipeline (phase 1) | Proposed |
 
 New ADRs: copy [template.md](template.md).

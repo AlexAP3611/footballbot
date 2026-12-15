@@ -6,7 +6,11 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
 authors = [{ name = "AlexAP3611" }]
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 footballbot = "footballbot.cli:main"

@@ -5,15 +5,17 @@ start a phase until the previous one is evaluated. Decisions behind this plan:
 [ADR-0005](decisions/0005-modelling-approach.md) and
 [ADR-0007](decisions/0007-interface.md).
 
-## Phase 0: Foundation ✅ (current)
+## Phase 0: Foundation ✅
 
 - Repository, Python project structure, tooling (uv, ruff, pytest, CI).
 - Decision records (ADRs) and learning guide.
 
-## Phase 1: Data pipeline
+## Phase 1: Data pipeline (current, [ADR-0010](decisions/0010-match-data-pipeline.md))
 
 - Download historical results and closing odds for LaLiga and Premier League
-  (several seasons) from a source whose terms allow it (ADR-0004).
+  (2018-19 to 2025-26) from a source whose terms allow it (ADR-0004).
+  Note: the source only has odds for the 2.5 line, and closing odds from
+  2019-20 (ADR-0010).
 - Clean and store them in a tidy table: one row per match.
 - Tests that check the data (no duplicates, no missing scores, etc.).
 - Learning: what a data pipeline is, pandas basics, reproducibility.

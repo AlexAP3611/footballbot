@@ -13,7 +13,7 @@ probabilities such as:
 | 2.5  | 55%  | 45%   |
 | 3.5  | 31%  | 69%   |
 
-> **Status:** project foundation only. No model yet. See the [roadmap](docs/roadmap.md).
+> **Status:** data pipeline (phase 1). No model yet. See the [roadmap](docs/roadmap.md).
 
 ## Scope
 
@@ -32,7 +32,12 @@ cd footballbot
 uv sync            # create the virtual environment and install dependencies
 uv run footballbot --version
 uv run pytest      # run the tests
+uv run footballbot data build   # download and prepare the match data
 ```
+
+Match data comes from [football-data.co.uk](https://www.football-data.co.uk/)
+and is downloaded by the code for your own use; it is never stored in this
+repository. Please respect the source's terms.
 
 ## Project layout
 
@@ -62,8 +67,7 @@ footballbot/
 ## Disclaimer
 
 This is a personal research and learning project. Predictions are
-probabilities, not certainties. Nothing here is betting advice. Bet
-responsibly and only where it is legal for you.
+probabilities, not certainties, and are provided without any warranty.
 
 ## License
 
